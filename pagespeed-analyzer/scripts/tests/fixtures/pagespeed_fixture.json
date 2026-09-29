@@ -1,0 +1,365 @@
+{
+  "lighthouseResult": {
+    "requestedUrl": "https://example.com/",
+    "finalUrl": "https://example.com/",
+    "fetchTime": "2026-02-26T17:10:00.000Z",
+    "runtimeError": null,
+    "categories": {
+      "performance": {
+        "title": "Performance",
+        "score": 0.81,
+        "auditRefs": [
+          {
+            "id": "render-blocking-resources",
+            "weight": 10,
+            "group": "load-opportunities"
+          },
+          {
+            "id": "unused-javascript",
+            "weight": 5,
+            "group": "load-opportunities"
+          },
+          {
+            "id": "server-response-time",
+            "weight": 1,
+            "group": "metrics"
+          }
+        ]
+      },
+      "accessibility": {
+        "title": "Accessibility",
+        "score": 0.92,
+        "auditRefs": [
+          {
+            "id": "color-contrast",
+            "weight": 1,
+            "group": "a11y-color-contrast"
+          }
+        ]
+      },
+      "best-practices": {
+        "title": "Best Practices",
+        "score": 0.95,
+        "auditRefs": [
+          {
+            "id": "is-on-https",
+            "weight": 1,
+            "group": "best-practices-trust-safety"
+          }
+        ]
+      },
+      "seo": {
+        "title": "SEO",
+        "score": 0.78,
+        "auditRefs": [
+          {
+            "id": "meta-description",
+            "weight": 1,
+            "group": "seo-content"
+          },
+          {
+            "id": "link-text",
+            "weight": 1,
+            "group": "seo-crawl"
+          }
+        ]
+      }
+    },
+    "audits": {
+      "first-contentful-paint": {
+        "score": 0.95,
+        "displayValue": "1.2 s",
+        "numericValue": 1200,
+        "scoreDisplayMode": "numeric"
+      },
+      "largest-contentful-paint": {
+        "score": 0.9,
+        "displayValue": "2.0 s",
+        "numericValue": 2000,
+        "scoreDisplayMode": "numeric"
+      },
+      "speed-index": {
+        "score": 0.88,
+        "displayValue": "2.4 s",
+        "numericValue": 2400,
+        "scoreDisplayMode": "numeric"
+      },
+      "total-blocking-time": {
+        "score": 0.72,
+        "displayValue": "180 ms",
+        "numericValue": 180,
+        "scoreDisplayMode": "numeric"
+      },
+      "interactive": {
+        "score": 0.86,
+        "displayValue": "2.8 s",
+        "numericValue": 2800,
+        "scoreDisplayMode": "numeric"
+      },
+      "cumulative-layout-shift": {
+        "score": 0.99,
+        "displayValue": "0.02",
+        "numericValue": 0.02,
+        "scoreDisplayMode": "numeric"
+      },
+      "network-requests": {
+        "scoreDisplayMode": "informative",
+        "details": {
+          "type": "table",
+          "items": [
+            {
+              "url": "https://example.com/main.js",
+              "resourceType": "Script",
+              "mimeType": "application/javascript",
+              "statusCode": 200,
+              "networkRequestTime": 0,
+              "transferSize": 120000,
+              "resourceSize": 200000,
+              "networkEndTime": 300
+            },
+            {
+              "url": "https://example.com/main.js",
+              "resourceType": "Script",
+              "mimeType": "application/javascript",
+              "statusCode": 200,
+              "networkRequestTime": 0,
+              "transferSize": 118000,
+              "resourceSize": 198000,
+              "networkEndTime": 280
+            },
+            {
+              "url": "https://example.com/style.css",
+              "resourceType": "Stylesheet",
+              "mimeType": "text/css",
+              "statusCode": 200,
+              "networkRequestTime": 0,
+              "transferSize": 60000,
+              "resourceSize": 70000,
+              "networkEndTime": 180
+            },
+            {
+              "url": "https://example.com/img/hero.jpg",
+              "resourceType": "Image",
+              "mimeType": "image/jpeg",
+              "statusCode": 200,
+              "networkRequestTime": 0,
+              "transferSize": 150000,
+              "resourceSize": 160000,
+              "networkEndTime": 450
+            },
+            {
+              "url": "https://example.com/vendor.js",
+              "resourceType": "Script",
+              "mimeType": "application/javascript",
+              "statusCode": 200,
+              "networkRequestTime": 0,
+              "transferSize": 90000,
+              "resourceSize": 300000,
+              "networkEndTime": 260
+            }
+          ]
+        }
+      },
+      "render-blocking-insight": {
+        "scoreDisplayMode": "metricSavings",
+        "details": {
+          "type": "table",
+          "items": [
+            {
+              "url": "https://example.com/style.css",
+              "wastedMs": 220,
+              "totalBytes": 60000
+            }
+          ]
+        }
+      },
+      "unused-javascript": {
+        "title": "Reduce unused JavaScript",
+        "score": 0.5,
+        "displayValue": "Potential savings of 0.8 s",
+        "scoreDisplayMode": "metricSavings",
+        "details": {
+          "type": "opportunity",
+          "overallSavingsMs": 800,
+          "items": [
+            {
+              "url": "https://example.com/main.js",
+              "totalBytes": 200000,
+              "wastedBytes": 80000,
+              "wastedPercent": 40
+            }
+          ]
+        }
+      },
+      "image-delivery-insight": {
+        "scoreDisplayMode": "metricSavings",
+        "details": {
+          "type": "table",
+          "items": [
+            {
+              "url": "https://example.com/img/hero.jpg",
+              "totalBytes": 150000,
+              "wastedBytes": 70000,
+              "node": {
+                "selector": "img.hero",
+                "snippet": "<img class='hero' src='/img/hero.jpg'>",
+                "nodeLabel": "Hero image"
+              },
+              "subItems": {
+                "items": [
+                  {
+                    "reason": "Uses legacy image format"
+                  },
+                  {
+                    "reason": "Image is larger than displayed size"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "total-byte-weight": {
+        "scoreDisplayMode": "metricSavings",
+        "details": {
+          "type": "table",
+          "items": [
+            {
+              "url": "https://example.com/main.js",
+              "totalBytes": 200000
+            },
+            {
+              "url": "https://example.com/img/hero.jpg",
+              "totalBytes": 150000
+            }
+          ]
+        }
+      },
+      "mainthread-work-breakdown": {
+        "scoreDisplayMode": "informative",
+        "numericValue": 560,
+        "details": {
+          "type": "table",
+          "items": [
+            {
+              "groupLabel": "Script Evaluation",
+              "duration": 300
+            },
+            {
+              "groupLabel": "Style & Layout",
+              "duration": 120
+            }
+          ]
+        }
+      },
+      "bootup-time": {
+        "scoreDisplayMode": "metricSavings",
+        "details": {
+          "type": "table",
+          "items": [
+            {
+              "url": "https://example.com/main.js",
+              "total": 240,
+              "scripting": 180,
+              "scriptParseCompile": 40
+            }
+          ]
+        }
+      },
+      "long-tasks": {
+        "scoreDisplayMode": "metricSavings",
+        "details": {
+          "type": "table",
+          "items": [
+            {
+              "url": "https://example.com/main.js",
+              "duration": 130,
+              "startTime": 500
+            },
+            {
+              "url": "https://example.com/main.js",
+              "duration": 90,
+              "startTime": 700
+            },
+            {
+              "url": "https://example.com/vendor.js",
+              "duration": 110,
+              "startTime": 900
+            }
+          ]
+        }
+      },
+      "script-treemap-data": {
+        "scoreDisplayMode": "informative",
+        "details": {
+          "type": "treemap-data",
+          "nodes": [
+            {
+              "name": "main.js",
+              "resourceBytes": 180000,
+              "encodedBytes": 110000,
+              "unusedBytes": 90000
+            },
+            {
+              "name": "main.js",
+              "resourceBytes": 200000,
+              "encodedBytes": 120000,
+              "unusedBytes": 80000
+            },
+            {
+              "name": "vendor.js",
+              "resourceBytes": 300000,
+              "encodedBytes": 200000,
+              "unusedBytes": 60000
+            }
+          ]
+        }
+      },
+      "render-blocking-resources": {
+        "title": "Eliminate render-blocking resources",
+        "score": 0.4,
+        "displayValue": "Potential savings of 1.2 s",
+        "scoreDisplayMode": "metricSavings",
+        "details": {
+          "type": "opportunity",
+          "overallSavingsMs": 1200
+        }
+      },
+      "server-response-time": {
+        "title": "Initial server response time was short",
+        "score": null,
+        "displayValue": null,
+        "scoreDisplayMode": "metricSavings",
+        "errorMessage": "missing document request timing",
+        "details": {
+          "type": "opportunity",
+          "overallSavingsMs": 0
+        }
+      },
+      "meta-description": {
+        "title": "Document does not have a meta description",
+        "score": 0,
+        "scoreDisplayMode": "binary"
+      },
+      "link-text": {
+        "title": "Links do not have descriptive text",
+        "score": 0,
+        "scoreDisplayMode": "binary",
+        "displayValue": "1 link found",
+        "details": {
+          "type": "table"
+        }
+      },
+      "is-on-https": {
+        "title": "Uses HTTPS",
+        "score": 1,
+        "scoreDisplayMode": "binary"
+      },
+      "color-contrast": {
+        "title": "Background and foreground colors have a sufficient contrast ratio",
+        "score": 1,
+        "scoreDisplayMode": "manual"
+      }
+    }
+  }
+}
